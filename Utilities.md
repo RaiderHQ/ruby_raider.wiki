@@ -1,1 +1,1 @@
-Lorem ispum
+Lorem ipsum
