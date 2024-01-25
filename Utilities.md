@@ -19,3 +19,9 @@ raider u url [URL]                    # Sets the default url for a project
 
 ## Logger.rb
 Available directly in Ruby Raider framework for recording information, errors, warnings etc. during code execution. Not available in projects built with Raider. 
+
+```ruby
+# @example Use logger manually
+RubyRaider::Logger.debug('This is info message')
+RubyRaider::Logger.warn('This is warning message')
+```
