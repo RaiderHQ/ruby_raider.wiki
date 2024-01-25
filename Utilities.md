@@ -25,3 +25,8 @@ Available directly in Ruby Raider framework for recording information, errors, w
 RubyRaider::Logger.debug('This is info message')
 RubyRaider::Logger.warn('This is warning message')
 ```
+
+To use loggers inside the projects, refer to documentation below:
+* Appium projects: [https://www.npmjs.com/package/@appium/support](https://www.npmjs.com/package/@appium/support)
+* Selenium projects: [https://www.selenium.dev/documentation/webdriver/troubleshooting/logging/](https://www.selenium.dev/documentation/webdriver/troubleshooting/logging/)
+* Watir projects: [https://www.rubydoc.info/gems/watir/Watir/Logger](https://www.rubydoc.info/gems/watir/Watir/Logger)
