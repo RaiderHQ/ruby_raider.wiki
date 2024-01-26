@@ -1,4 +1,4 @@
-### Requirements
+## Requirements
 
 
 To start working with a mobile testing framework, you are going to need:
@@ -33,7 +33,7 @@ raider u builds
 ```
 
 
-### Important
+## Important
 Remember to add your Java path on the Appium Inspector and the Android tools path, you can look how to do it here: [https://medium.com/@mlapeter/setting-up-appium-56e8702ee97f](https://medium.com/@mlapeter/setting-up-appium-56e8702ee97f)
 
 Remember to use the full path of the app that you download in the capabilities file.
