@@ -37,7 +37,13 @@ Configurations helping to follow Ruby's style guide and syntax conventions. Pred
 
 Lists of Raider gem dependencies and their specific versions.
 
-
+## Web Testing Frameworks
+```
+/models
+  /data
+  model_factory.rb
+```
+All web testing frameworks have user data to test against.
 ## Rspec Frameworks
 ```
 /spec
@@ -53,11 +59,3 @@ All tests are kept in _Spec_ folder. You may choose to add subdirectories.
   login.feature
 ```
 _Features_ directory contains all the tests, the test steps and support folder that initialises necessary helpers.
-
-## Web Testing Frameworks
-```
-/models
-  /data
-  model_factory.rb
-```
-All web testing frameworks have user data to test against.
