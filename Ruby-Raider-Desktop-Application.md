@@ -17,5 +17,7 @@ https://allurereport.org/docs/install-for-windows/
 https://allurereport.org/docs/install-for-macos/
 https://allurereport.org/docs/install-for-linux/
 
-Now you are ready to install the Ruby Raider desktop app, happy testing!
+You are ready to install the Ruby Raider desktop app, happy testing!
+
+
 
